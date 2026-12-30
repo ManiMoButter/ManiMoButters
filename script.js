@@ -15,16 +15,16 @@ const PRODUCTS = {
         tagline: "“Walang sabit, unlike your ex.”",
         desc: "Smooth and rich, made with pure peanuts. No flour, no fillers. Perfect on pandesal or straight from the spoon.",
         sizes: [
-          { size: "500g", price: 165, img: "images/creamy-500.jpg" },
-          { size: "250g", price: 85,  img: "images/creamy-250.jpg" },
+          { size: "500g", price: 180, img: "images/creamy-500.jpg" },
+          { size: "250g", price: 95,  img: "images/creamy-250.jpg" },
         ],
       },
       Crunchy: {
         tagline: "“Maingay kainin, pero masarap.”",
         desc: "Loaded with real peanut bits for a satisfying bite. Still no flour and no fillers, just pure peanuts.",
         sizes: [
-          { size: "500g", price: 180, img: "images/crunchy-500.jpg" },
-          { size: "250g", price: 95,  img: "images/crunchy-250.jpg" },
+          { size: "500g", price: 195, img: "images/crunchy-500.jpg" },
+          { size: "250g", price: 105,  img: "images/crunchy-250.jpg" },
         ],
       },
     },
@@ -36,8 +36,8 @@ const PRODUCTS = {
         tagline: "“Lasapin mo ang sarap ko.”",
         desc: "Thick, caramel-sweet coconut jam made with natural panotcha sugar (tagapulot) and pure coconut milk.",
         sizes: [
-          { size: "250g", price: 160, img: "images/coco-250.jpg" },
-          { size: "4oz",  price: 75,  img: "images/coco-4oz.jpg" },
+          { size: "250g", price: 175, img: "images/coco-250.jpg" },
+          { size: "4oz",  price: 85,  img: "images/coco-4oz.jpg" },
         ],
       },
     },
